@@ -1,6 +1,7 @@
 Welcome to the ServiceSite-Api-Testing wiki!
 
 | test case id | Status |
+|:----------:|:-------------:|
 | T1 | O |
 | T2 | O |
 | T3 | O |
